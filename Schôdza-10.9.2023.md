@@ -1,5 +1,5 @@
-Dátum: 27.9.2023 8:30
-Prítomní: Silvia Bieliková, Miroslav Cibula, Samuel Slávik, Ihor Baltsat
+Dátum: 10.9.2023 8:30
+Prítomní: Oliver,Adam,Šimon,Jozef
 
 ***
 Agenda:
