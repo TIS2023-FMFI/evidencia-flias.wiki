@@ -1,4 +1,4 @@
-Dátum: 10.10.2023 13:00
+Dátum: 10.10.2023 13:00 \
 Prítomní: Oliver, Adam, Šimon
 
 ***
