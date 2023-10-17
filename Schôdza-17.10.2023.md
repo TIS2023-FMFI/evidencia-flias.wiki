@@ -1,8 +1,8 @@
-Dátum: 17.10.2023 13:00
+Dátum: 17.10.2023 13:00 \
 Prítomní: Oliver, Adam, Šimon, Jozef
 
 ***
-## Agenda:
+## Agenda
 * Zhrnutie práce od posledného stretnutia
 * Diskusia o technológiách
 * Plán práce na návrhu IS
@@ -20,7 +20,7 @@ Prítomní: Oliver, Adam, Šimon, Jozef
   * Za základe znalostí členov tímu sme ako jazyk implementácie zvolili Python a HTML/CSS/JS.
   * Porozprávali sme sa o dostupných webových technológiách v Pythone:
     * *Flask*: minimalistický [webový framework](https://flask.palletsprojects.com/en/3.0.x/quickstart/#a-minimal-application), práca s databázou pomocou externých doplnkov, zabezpečenie systému a prihlasovania je nutné riešiť samostatne
-    * *Django*: [plnohodnotný webový framework](https://flask.palletsprojects.com/en/3.0.x/quickstart/#a-minimal-application), práca s databázou je vstavaný komponent frameworku, veľký dôraz na bezpečnosť a efektivitu vývoja
+    * *Django*: [plnohodnotný webový framework](https://djangoproject.com), práca s databázou je vstavaný komponent frameworku, veľký dôraz na bezpečnosť a efektivitu vývoja
     * Tím preferuje využitie Django frameworku, na ktorom budeme stavať náš IS.
   * Na štýlovanie systému využijeme knižnicu [Bootstrap](https://getbootstrap.com).
   * Treba sa pozrieť na možnosti týkajúce sa rozoznávania manometrov (TODO).
