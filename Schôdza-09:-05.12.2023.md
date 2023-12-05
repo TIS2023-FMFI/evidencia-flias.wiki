@@ -1,5 +1,5 @@
 Dátum: 05.12.2023 13:00 \
-Prítomní: Šimon, Oliver, Jozef,Adan
+Prítomní: Šimon, Oliver, Jozef,Adam
 
 ***
 ## Agenda
