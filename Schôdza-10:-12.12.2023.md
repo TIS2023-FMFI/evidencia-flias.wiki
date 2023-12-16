@@ -10,7 +10,7 @@ Prítomní: Šimon, Oliver, Jozef, Adam
 ## Zápisnica
 * Zhrnutie práce od posledného stretnutia
   * Adam: Správa dodávateľov [#38](https://github.com/TIS2023-FMFI/evidencia-flias/issues/38)
-  * Jozef: Zoznam fliaš [#36](https://github.com/TIS2023-FMFI/evidencia-flias/issues/36)
+  * Jozef: Zoznam fliaš [#36](https://github.com/TIS2023-FMFI/evidencia-flias/issues/36) (Bol chorý)
   * Oliver: Správa plynov [#37](https://github.com/TIS2023-FMFI/evidencia-flias/issues/37)
   * Šimon: Správa používateľov [#39](https://github.com/TIS2023-FMFI/evidencia-flias/issues/39)
 * Rozdelenie úloh na ďalší týždeň
